@@ -6,8 +6,8 @@ BASE_DIR = Path(__file__).parent
 SOURCE_DIR = BASE_DIR
 INGESTED_DIR = SOURCE_DIR / "ingested"
 
-INPUT_FILE  = SOURCE_DIR  / "data/student_placement_salary.csv"
-OUTPUT_FILE = INGESTED_DIR / "data/student_placement_salary.csv"
+INPUT_FILE = SOURCE_DIR / "data" / "student_placement_salary.csv"
+OUTPUT_FILE = INGESTED_DIR / "student_placement_salary.csv"
 
 
 def ingest_data():

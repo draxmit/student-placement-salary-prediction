@@ -74,7 +74,7 @@ def main():
     }
 
     st.title("Student Placement & Salary Predictor")
-    st.markdown("***Frederick Allensius - 42 - Dataset B - UTS Model Deployment 2025/2026***")
+    st.markdown("***Student Placement & Salary Prediction***")
     
     st.info("**Adjust the student parameters in the sidebar and click 'Run Prediction' to see the results.**")
 

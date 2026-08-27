@@ -21,7 +21,7 @@ def run_pipeline():
     print("Step 1: Data Ingestion")
     ingest_data()
 
-    df = pd.read_csv(BASE_DIR / "ingested" / "data/student_placement_salary.csv")
+    df = pd.read_csv(BASE_DIR / "ingested" / "student_placement_salary.csv")
     df.drop(columns=["student_id"], inplace=True, errors="ignore")
 
     features = NUM_FEAT + CAT_FEAT
